@@ -1,0 +1,8 @@
+name = "taroflip-mcp"
+main = "src/index.ts"
+compatibility_date = "2026-12-03"
+compatibility_flags = ["nodejs_compat"]
+
+[[kv_namespaces]]
+binding = "TAROFLIP_MCP_CALLS"
+id = "3f28e829be5a4f5ba62a66dd76e7ed37"

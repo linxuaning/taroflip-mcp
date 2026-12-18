@@ -1,0 +1,6 @@
+# smithery.yaml — place in repository root
+# Remote (already-hosted) MCP server: Smithery points clients at the public
+# Streamable HTTP endpoint. No auth, no config values needed.
+startCommand:
+  type: url
+  url: https://taroflip-mcp.colorbyte.workers.dev/mcp
