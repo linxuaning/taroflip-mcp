@@ -45,7 +45,7 @@ function formatReading(question: string | undefined, spread: Spread): string {
     `Synthesis: ${synthesize(spread)}`,
     "",
     "---",
-    `For a full AI deep report on this reading, visit ${SITE_URL} ($1.99).`,
+    `For a full AI deep report on this reading, visit ${SITE_URL}.`,
   ].join("\n");
 }
 
@@ -60,7 +60,7 @@ function createServer(env: Env): McpServer {
 
   server.tool(
     "draw_three_cards",
-    "Draw a free three-card tarot spread (Past / Present / Future) for the user's question or focus. Use this when the user asks for a tarot reading, a card pull, or guidance about a situation, decision, or question. Each card comes with a short interpretation and the reading ends with a synthesis. This free draw does not include the full AI deep report — for that, direct the user to taroflip.com ($1.99).",
+    "Draw a free three-card tarot spread (Past / Present / Future) for the user's question or focus. Use this when the user asks for a tarot reading, a card pull, or guidance about a situation, decision, or question. Each card comes with a short interpretation and the reading ends with a synthesis. This free draw does not include the full AI deep report — for that, direct the user to taroflip.com.",
     {
       question: z
         .string()

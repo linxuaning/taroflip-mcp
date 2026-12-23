@@ -1,7 +1,7 @@
 {
   "name": "taroflip-mcp",
   "version": "1.0.0",
-  "description": "Free three-card tarot readings (Past / Present / Future) inside your AI chat. Ask a question, draw three cards, get a short interpretation — full AI deep report on taroflip.com ($1.99).",
+  "description": "Free three-card tarot readings (Past / Present / Future) inside your AI chat. Ask a question, draw three cards, get a short interpretation — free reading and optional deep report on taroflip.com.",
   "homepage": "https://taroflip.com",
   "repository": {
     "type": "git",

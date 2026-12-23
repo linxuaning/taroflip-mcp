@@ -4,7 +4,7 @@ A free three-card tarot reading, callable by any MCP client (ChatGPT, Claude, �
 
 - **Live endpoint:** `https://taroflip-mcp.colorbyte.workers.dev/mcp`
 - **Transport:** Streamable HTTP (stateless, plain JSON responses)
-- **Tool:** `draw_three_cards` — draws Past / Present / Future from a full 78-card deck (upright ~70% / reversed ~30%), with a short interpretation per card, a synthesis, and a link to the full AI deep report on https://taroflip.com ($1.99).
+- **Tool:** `draw_three_cards` — draws Past / Present / Future from a full 78-card deck (upright ~70% / reversed ~30%), with a short interpretation per card, a synthesis, and a link to the free reading and optional deep report on https://taroflip.com.
 - **Auth:** none in v1 (public). No payment inside the tool.
 - **Usage counter:** `GET https://taroflip-mcp.colorbyte.workers.dev/stats` → `{"draw_three_cards": N, ...}` (KV-backed, one key per call; counts converge within ~1 minute — KV list reads are eventually consistent, so treat the number as a lower bound that catches up, not a realtime exact figure).
 - **Stack:** Cloudflare Worker (TypeScript) + `@modelcontextprotocol/sdk` 1.32 + Cloudflare KV (`TAROFLIP_MCP_CALLS`). Free tier only, no custom domain.
@@ -56,14 +56,14 @@ curl -s -X POST https://taroflip-mcp.colorbyte.workers.dev/mcp \
 
 ## Listing materials (draft — submissions need the user)
 
-- **Short description:** Free three-card tarot readings (Past / Present / Future) inside your AI chat. Ask a question, draw three cards, get a short interpretation — full AI deep report on taroflip.com ($1.99).
+- **Short description:** Free three-card tarot readings (Past / Present / Future) inside your AI chat. Ask a question, draw three cards, get a short interpretation — free reading and optional deep report on taroflip.com.
 - **Long description:** TaroFlip brings a classic three-card tarot spread to ChatGPT and Claude. One tool, `draw_three_cards`, draws from a full 78-card deck and returns Past, Present and Future positions with concise interpretations and a synthesis. Free, no sign-up. A deeper AI report is available on the website.
 - **Tags:** tarot, tarot-reading, divination, spirituality, fortune-telling, ai-chat
 - **Category:** Lifestyle / Entertainment
 - **Homepage:** https://taroflip.com
 - **MCP endpoint:** https://taroflip-mcp.colorbyte.workers.dev/mcp
 - **Icon:** taroflip.com logo (reuse the site's existing mark)
-- **Pricing:** free tool; optional $1.99 deep report on the website (no in-chat purchase)
+- **Pricing:** free tool; optional deep report on the website (no in-chat purchase)
 
 ## What still needs the user (not done by this build)
 
